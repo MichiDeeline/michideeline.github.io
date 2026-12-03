@@ -4,6 +4,8 @@ BSIT Student
 Email: marquezadeline04@gmail.com
 
 # WORDWISE FIGMA DESIGN
+Wordwise is a mobile learning app that helps to enhance your vocabulary.
+
 <img width="393" height="852" alt="ADMIN HOMESCREEN" src="https://github.com/user-attachments/assets/92b62aa0-abdc-4831-b6ad-24861f321623" />
 <img width="393" height="852" alt="LOG IN ADMIN" src="https://github.com/user-attachments/assets/56f34368-20aa-4c4b-983c-05bfe764c898" />
 <img width="393" height="852" alt="ADMIN DASHBOARD" src="https://github.com/user-attachments/assets/e1dbb72f-34c9-4b44-9928-66b929c6f407" />
@@ -37,5 +39,8 @@ Email: marquezadeline04@gmail.com
 <img width="393" height="852" alt="BREATHE" src="https://github.com/user-attachments/assets/c1a9ad9d-0c73-4e2f-a15d-4fb57fbebcbf" />
 <img width="393" height="852" alt="BRAVE" src="https://github.com/user-attachments/assets/155204ee-9c2c-4582-9f8e-0269d3f2d816" />
 <img width="393" height="852" alt="BEGINNER" src="https://github.com/user-attachments/assets/1e43d317-c5d0-4ec7-bb01-c10a11f80790" />
+
+Designed by: Marquez Adeline
+
 
 # CANVA DESIGNS
