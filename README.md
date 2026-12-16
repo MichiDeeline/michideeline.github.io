@@ -1,10 +1,18 @@
-# Adeline B. Marquez
-BSIT Student
-# Contact
-Email: marquezadeline04@gmail.com
+# ADELINE B. MARQUEZ
+BSIT STUDENT
+# SCHOOL
+CENTRAL PHILIPPINE STATE UNIVERSITY MOISES PADILLA CAMPUS
+# CERTIFICATE & ACHIEVEMENTS
+
+# CANVA DESIGNS
+
+STUDYHUB is a website is a website landing page design created to promote an AI- Powered learning platforms that helps students improve their study habits and academic performance. The design uses a combination of purple, lavender, pink and white colors to create a modern friendly, and welcoming appearance. StudyHub aims to present a helpful, accessible and interactive learning platform that make studying easier, more organized, and enjoyable for students.
+
+<img width="1366" height="1568" alt="1_20261203_214009_0000" src="https://github.com/user-attachments/assets/70665a59-dcc3-48dd-bef0-43ab5b049b53" />
 
 # WORDWISE FIGMA DESIGN
-Wordwise is a mobile learning app that helps to enhance your vocabulary.
+
+WORDWISE is a mobile vocabulary learning application design to help student to improve their vocabulary, spelling, and understanding of words. It provides interactive learning features such as flashcards, word meanings, spelling quizzes, and saved words to make learning easier, more engaging, and enjoyable. The design features a soft purple and pastel color palette, friendly illustrations, and a cute owl mascot to create a student-friendly interface. It's simple navigation and organized layout allow users to explore different learning activities easily.
 
 <img width="393" height="852" alt="ADMIN HOMESCREEN" src="https://github.com/user-attachments/assets/92b62aa0-abdc-4831-b6ad-24861f321623" />
 <img width="393" height="852" alt="LOG IN ADMIN" src="https://github.com/user-attachments/assets/56f34368-20aa-4c4b-983c-05bfe764c898" />
@@ -43,4 +51,4 @@ Wordwise is a mobile learning app that helps to enhance your vocabulary.
 Designed by: Marquez Adeline
 
 
-# CANVA DESIGNS
+
